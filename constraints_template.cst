@@ -1,0 +1,12 @@
+// Copy only the signals required by your selected top-level wrapper.
+// Replace <pin> and the I/O standard with values from your exact board manual.
+// Example syntax (verify against your installed Gowin IDE/device):
+// IO_LOC "clk" <pin>;
+// IO_PORT "clk" PULL_MODE=UP DRIVE=8;
+// IO_LOC "rst_n" <pin>;
+// IO_LOC "clear" <pin>;
+// IO_LOC "input_valid" <pin>;
+// IO_LOC "a_in[0]" <pin>;
+// IO_LOC "b_in[0]" <pin>;
+// IO_LOC "result_valid" <pin>;
+// IO_LOC "c_out[0]" <pin>;
