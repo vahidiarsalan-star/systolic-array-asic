@@ -1,0 +1,38 @@
+name: RTL verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install simulator
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+      - name: Check documentation links
+        run: python3 scripts/check_docs.py
+      - name: Run array, control, and UART regression
+        run: python3 sim/run_tests.py
+      - name: Preserve verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-evidence
+          path: |
+            build/verification/*.log
+            build/verification/*.hex
+            build/verification/summary.json
+          if-no-files-found: warn
+          retention-days: 30

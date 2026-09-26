@@ -1,0 +1,43 @@
+=== baseline_4x4 ===
+PASS: signed INT8 4x4 systolic-array matrix multiply verified
+<repo>\tb\tb_systolic_array_4x4.sv:90: $finish called at 151000 (1ps)
+
+=== baseline_8x8 ===
+PASS: signed INT8 8x8 systolic-array matrix multiply verified
+<repo>\tb\tb_systolic_array_8x8.sv:86: $finish called at 271000 (1ps)
+
+=== uart_to_array ===
+PASS: Tang Primer UART-to-8x8-array path verified
+<repo>\tb\tb_tang_primer_20k_top.sv:123: $finish called at 621675000 (1ps)
+
+=== array_4x4_seed_1 ===
+PASS: array regression N=4 cases=72 results=1152
+<repo>\tb\tb_array_regression.sv:78: $finish called at 14526000 (1ps)
+
+=== array_4x4_seed_42 ===
+PASS: array regression N=4 cases=72 results=1152
+<repo>\tb\tb_array_regression.sv:78: $finish called at 14526000 (1ps)
+
+=== array_4x4_seed_2026 ===
+PASS: array regression N=4 cases=72 results=1152
+<repo>\tb\tb_array_regression.sv:78: $finish called at 14526000 (1ps)
+
+=== array_8x8_seed_1 ===
+PASS: array regression N=8 cases=72 results=4608
+<repo>\tb\tb_array_regression.sv:78: $finish called at 26046000 (1ps)
+
+=== array_8x8_seed_42 ===
+PASS: array regression N=8 cases=72 results=4608
+<repo>\tb\tb_array_regression.sv:78: $finish called at 26046000 (1ps)
+
+=== array_8x8_seed_2026 ===
+PASS: array regression N=8 cases=72 results=4608
+<repo>\tb\tb_array_regression.sv:78: $finish called at 26046000 (1ps)
+
+=== uart_divisor_16 ===
+PASS: UART divisor=16 bytes=256 false-start and bad-stop rejection
+<repo>\tb\tb_uart.sv:45: $finish called at 495440000 (1ps)
+
+=== uart_divisor_234 ===
+PASS: UART divisor=234 bytes=256 false-start and bad-stop rejection
+<repo>\tb\tb_uart.sv:45: $finish called at 7245260000 (1ps)

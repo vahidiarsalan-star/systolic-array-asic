@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.vcd
+*.fst
+*.out
+*.vvp
+*.log
+*.bak
+gowin/impl/

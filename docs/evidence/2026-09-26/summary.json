@@ -1,0 +1,87 @@
+{
+  "generated_utc": "2026-09-26T19:49:19.421389+00:00",
+  "source_sha256": "a3e7667cb04b2931ab9b4681b2e74bf12dd3c8b5cb30628596d00ad9ae5212fc",
+  "status": "PASS",
+  "tools": {
+    "python": "3.14.6",
+    "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)"
+  },
+  "results": [
+    {
+      "test": "baseline_4x4",
+      "status": "PASS",
+      "matrix_products": 1,
+      "scalar_results": 16
+    },
+    {
+      "test": "baseline_8x8",
+      "status": "PASS",
+      "matrix_products": 1,
+      "scalar_results": 64
+    },
+    {
+      "test": "uart_to_array",
+      "status": "PASS",
+      "matrix_products": 1,
+      "scalar_results": 64
+    },
+    {
+      "test": "array_4x4_seed_1",
+      "status": "PASS",
+      "seed": 1,
+      "matrix_products": 72,
+      "scalar_results": 1152
+    },
+    {
+      "test": "array_4x4_seed_42",
+      "status": "PASS",
+      "seed": 42,
+      "matrix_products": 72,
+      "scalar_results": 1152
+    },
+    {
+      "test": "array_4x4_seed_2026",
+      "status": "PASS",
+      "seed": 2026,
+      "matrix_products": 72,
+      "scalar_results": 1152
+    },
+    {
+      "test": "array_8x8_seed_1",
+      "status": "PASS",
+      "seed": 1,
+      "matrix_products": 72,
+      "scalar_results": 4608
+    },
+    {
+      "test": "array_8x8_seed_42",
+      "status": "PASS",
+      "seed": 42,
+      "matrix_products": 72,
+      "scalar_results": 4608
+    },
+    {
+      "test": "array_8x8_seed_2026",
+      "status": "PASS",
+      "seed": 2026,
+      "matrix_products": 72,
+      "scalar_results": 4608
+    },
+    {
+      "test": "uart_divisor_16",
+      "status": "PASS",
+      "byte_values": 256
+    },
+    {
+      "test": "uart_divisor_234",
+      "status": "PASS",
+      "byte_values": 256
+    }
+  ],
+  "totals": {
+    "suites_passed": 11,
+    "matrix_products": 435,
+    "scalar_results": 17424,
+    "byte_values": 512
+  }
+}
